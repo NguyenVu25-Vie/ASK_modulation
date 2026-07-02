@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# Simulation
+sim/out/
+sim/work/
+*.log
+*.jou
+*.pb
+
+# Vivado generated
+*.xsa
+xsa/
+.Xil/
+
+# Gemini / IDE
+.agents/
+.codex
+.vscode/
+.idea/
+
+# Local Docs
+current_process.md
